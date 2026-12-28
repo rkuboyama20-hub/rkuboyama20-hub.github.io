@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>採用支援｜株式会社レバレッジ</title>
+<meta name="description" content="株式会社レバレッジの採用支援(RPO)サービス紹介ページ。採用実務をまるごと代行し、御社は最終判断だけ。求人原稿作成、スカウト運用、求人媒体の販売・選定・掲載、エージェントコントロール、一次面接代行。料金は月額15万円〜の固定・成果報酬なし。北九州の中小企業向け。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1C1917; --ink2:#36322F; --sub:#4A4542;
+    --orange:#F26B1D; --orange-soft:#FDF0E7;
+    --bg:#FFFFFF; --bg2:#FAF8F6; --line:#E7E3DF;
+    --disp:"Noto Sans JP",system-ui,sans-serif;
+    --body:"Noto Sans JP",system-ui,sans-serif;
+    --en:"Space Grotesk",sans-serif;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;word-break:auto-phrase;overflow-wrap:break-word}
+  h1,h2,h3,h4{text-wrap:balance}
+  p{text-wrap:pretty}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  a{color:inherit}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  .rvids{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:22px 0 30px}
+  @media(max-width:720px){.rvids{grid-template-columns:1fr;gap:26px}}
+  .rvid .vt{font-size:15.5px;font-weight:700;color:var(--ink);margin-bottom:10px;line-height:1.5}
+  .rvid .vt span{display:block;font-size:12.5px;color:var(--orange);letter-spacing:.08em;margin-bottom:2px}
+  .rvid .vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);box-shadow:0 6px 24px rgba(28,25,23,.08)}
+  .rvid .vid:empty{display:none}
+  .rvid .vid iframe,.rvid .vid video,.rvid .vid img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+  .rvid .vid button.play{position:absolute;inset:0;border:0;background:none;cursor:pointer}
+  .rvid .vid button.play::after{content:"▶";position:absolute;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;padding-left:3px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .rvid .vid:not(.pbr) button.play::after{top:14px;bottom:auto}
+  @media(max-width:600px){.rvid .vid button.play::after{width:44px;height:44px;font-size:15px;right:10px}.rvid .vid:not(.pbr) button.play::after{top:10px}.rvid .vid.pbr button.play::after{bottom:10px}}
+  .rvid .cap{font-size:13px;color:var(--sub);margin-top:8px}
+</style>
+<link rel="stylesheet" href="common.css?v=8">
+<script>/* ページの切り替わり：前のページから続けてオレンジの画面を出す */if(/^lvpt\|/.test(window.name)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-in','pt-on')</script>
+<link rel="stylesheet" href="design.css?v=3">
+</head>
+<body id="lv" data-page="recruit">
+
+<!-- ===== ヘッダー（全ページ共通） ===== -->
+<header class="hdr" id="hdr"><div class="wrap">
+  <a class="brand" href="index.html">
+    <svg width="26" height="24" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
+    <span>株式会社レバレッジ<br><span class="en">LEVERAGE</span></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><span></span></button>
+  <nav class="gnav" id="gnav" aria-label="メインメニュー">
+    <a href="about.html">私たちについて</a>
+    <a href="recruit.html" aria-current="page">採用支援</a>
+    <a href="ai.html">AI業務効率化</a>
+    <a href="faq.html">よくある質問</a>
+    <a href="company.html">会社概要</a>
+    <a href="contact.html" class="hdr-cta">無料相談</a>
+  </nav>
+</div></header>
+
+
+<!-- ===== ヒーロー ===== -->
+<style>
+  .hero{background:var(--bg2);border-bottom:1px solid var(--line);padding:44px 0 56px}
+  .crumb{font-size:13px;color:var(--sub);margin-bottom:22px}
+  .crumb a{color:var(--sub);text-decoration:none}
+  .crumb a:hover{color:var(--orange)}
+  .hero .eyebrow{font-family:var(--en);font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--orange);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+  .hero .eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
+  .hero h1{font-family:var(--disp);font-size:clamp(28px,4.6vw,42px);font-weight:900;line-height:1.35;letter-spacing:.02em;text-wrap:balance}
+  .hero h1 .hl{color:var(--orange)}
+  .hero .lead{margin-top:18px;font-size:15.5px;color:var(--ink2);line-height:1.95;max-width:40em}
+  .hero .btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:14.5px;text-decoration:none}
+  .btn-primary{background:var(--orange);color:#fff}
+  .btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
+</style>
+<section class="hero fv-svc fv-rec"><div class="wrap">
+  <div class="crumb"><a href="index.html">ホーム</a> ／ 採用支援</div>
+  <div class="fv">
+    <div>
+      <div class="eyebrow">SERVICE 01 ｜ 採用支援</div>
+      <h1><span class="s">採用の実務は、</span><span class="l">まるごと</span><span class="l">手放す。</span></h1>
+      <p class="lead">求人づくりから応募対応、面接まで。採用にかかる“手を動かす仕事”をレバレッジが引き受けます。北九州から、近くで付き添います。</p>
+      <div class="btns">
+        <a href="#contact" class="btn btn-primary" data-form>無料で相談する</a>
+        <a href="#service" class="btn btn-ghost">サービスを見る</a>
+      </div>
+    </div>
+    <ul class="handoff"><li>求人原稿づくり<small>レバレッジ</small></li><li>スカウト<small>レバレッジ</small></li><li>応募者とのやり取り<small>レバレッジ</small></li><li>紹介会社とのやり取り<small>レバレッジ</small></li><li>一次面接<small>レバレッジ</small></li><li>会う・決める<small>御社はこれだけ</small></li></ul>
+  </div>
+</div></section>
+
+<!-- ===== こんな悩み ===== -->
+<style>
+  .sec{padding:58px 0;scroll-margin-top:72px}
+  .eyebrow{font-family:var(--en);font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--orange);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
+  .sec h2{font-family:var(--disp);font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:.03em;line-height:1.4;margin-bottom:18px;text-wrap:balance}
+  .band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .worry-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+  .worry-grid div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:14px;color:var(--ink2);line-height:1.8;display:flex;gap:10px}
+  .worry-grid div::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);flex-shrink:0;margin-top:9px}
+  .worry-lead{font-size:15px;color:var(--ink2);line-height:1.95;max-width:40em}
+  .answer{margin-top:28px;background:var(--orange-soft);border-radius:14px;padding:22px 24px;font-size:15px;color:var(--ink);line-height:1.95;font-weight:500}
+  .answer b{color:var(--orange)}
+  @media(max-width:720px){.worry-grid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="worry"><div class="wrap">
+  <div class="eyebrow">PROBLEM</div>
+  <h2>採用、こんな状態になっていませんか。</h2>
+  <p class="worry-lead">人手が足りないのに、採用に手が回らない。その悪循環を断つのが、レバレッジの採用支援です。</p>
+  <div class="worry-grid">
+    <div>求人を出しても、応募がほとんど来ない</div>
+    <div>採用の専任担当がいない。社長や現場が兼務している</div>
+    <div>応募者への連絡・日程調整が後回しになり、逃してしまう</div>
+    <div>どの媒体に、どう出せばいいのか分からない</div>
+    <div>スカウトを送りたいが、文面を考える時間がない</div>
+    <div>紹介会社からのメールが多すぎて、さばききれない</div>
+  </div>
+  <div class="answer"><b>その「手を動かす仕事」、まるごと引き受けます。</b><br>社長様・採用担当者様が本業に集中できるよう、採用実務をレバレッジが代行。御社は「会う・決める」に専念できます。</div>
+</div></section>
+
+<!-- ===== サービス詳細 ===== -->
+<style>
+  .svc-lead{font-size:15px;color:var(--ink2);line-height:1.95;max-width:42em}
+  .svc-list{margin-top:28px;display:flex;flex-direction:column;gap:14px}
+  .svc-item{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+  .svc-item .no{font-family:var(--en);font-size:15px;font-weight:700;color:#fff;background:var(--orange);width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center}
+  .svc-item h3{font-size:16.5px;font-weight:700;margin-bottom:6px}
+  .svc-item p{font-size:14px;color:var(--sub);line-height:1.9}
+  @media(max-width:720px){.svc-item{grid-template-columns:1fr;gap:10px}}
+</style>
+<section class="sec band" id="service"><div class="wrap">
+  <div class="eyebrow">SERVICE</div>
+  <h2>採用支援でできること</h2>
+  <p class="svc-lead">採用の一部だけでも、全部まるごとでも。御社の状況に合わせて、必要なところをお引き受けします。</p>
+  <!-- 紹介動画：差し替えるときは videos/ の rpo.mp4（採用代行）・media.mp4（求人媒体）と、それぞれの -poster.jpg を入れ替える -->
+  <div class="rvids">
+    <div class="rvid">
+      <p class="vt"><span>01 採用代行</span>採用の実務を、まるごと引き受けます</p>
+      <div class="vid" data-youtube="" data-mp4="videos/rpo.mp4" data-poster="videos/rpo-poster.jpg" data-title="採用代行"></div>
+      <p class="cap">約1分・音声あり</p>
+    </div>
+    <div class="rvid">
+      <p class="vt"><span>03 求人媒体の販売</span>求人媒体の販売、お任せください</p>
+      <div class="vid pbr" data-youtube="" data-mp4="videos/media.mp4" data-poster="videos/media-poster.jpg" data-title="求人媒体の販売"></div>
+      <p class="cap">約50秒・音声あり</p>
+    </div>
+  </div>
+  <div class="svc-list">
+    <div class="svc-item"><div class="no">01</div><div><h3>採用代行（RPO）</h3><p>「誰を・どう採るか」の設計から、日々の実務まで。採用計画づくり、進捗管理、応募者とのやり取りまで、御社の採用チームの一員として動きます。どこまで任せるかは自由に選べます。</p></div></div>
+    <div class="svc-item"><div class="no">02</div><div><h3>求人原稿の作成・改善</h3><p>「応募したい」と思わせる求人原稿を作成・改善します。ターゲットに刺さる訴求に組み立て直し、応募が集まる見せ方に整えます。今出している原稿の立て直しからでもOKです。</p></div></div>
+    <div class="svc-item"><div class="no">03</div><div><h3>求人媒体の販売・選定・掲載サポート</h3><p>Indeed PLUS・Airワーク・dodaなど、数ある媒体から御社の採用に合うものを選定。媒体の手配・販売から、掲載・運用のサポートまで一貫してお手伝いします。「どこに出せばいいか分からない」をなくします。</p></div></div>
+    <div class="svc-item"><div class="no">04</div><div><h3>スカウト運用</h3><p>“待つ採用”から“攻める採用”へ。狙った人材へ直接アプローチします。候補者の選定からスカウト文面の作成・送信・返信対応まで代行。手が止まりがちなスカウトを、止めずに回します。</p></div></div>
+    <div class="svc-item"><div class="no">05</div><div><h3>エージェント（紹介会社）コントロール</h3><p>複数の人材紹介会社とのやり取りを、まとめて代行。求人要件の共有、紹介メールの仕分け・返信、候補者の整理までお引き受けします。「紹介会社を増やすほど手が止まる」を解消します。</p></div></div>
+    <div class="svc-item"><div class="no">06</div><div><h3>一次面接の代行</h3><p>カジュアル面談や一次面接を代行。人柄や仕事観を見極め、御社に合いそうな方だけを次の面接へお通しします。御社は、絞り込まれた候補者と「会う・決める」に集中できます。</p></div></div>
+  </div>
+</div></section>
+
+<!-- ===== 進め方 ===== -->
+<style>
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:26px;counter-reset:f}
+  .flow-step{position:relative;padding:0 16px}
+  .flow-step:not(:last-child){border-right:1px solid var(--line)}
+  .flow-step .n{font-family:var(--en);font-size:14px;font-weight:700;color:var(--orange)}
+  .flow-step h4{font-size:15px;font-weight:700;margin:5px 0 6px}
+  .flow-step p{font-size:14px;color:var(--sub);line-height:1.8}
+  @media(max-width:720px){.flow{grid-template-columns:1fr;gap:14px}.flow-step{border-right:none!important;border-left:2px solid var(--line)}}
+</style>
+<section class="sec" id="flow"><div class="wrap">
+  <div class="eyebrow">HOW IT WORKS</div>
+  <h2>進め方</h2>
+  <div class="flow">
+    <div class="flow-step"><div class="n">01</div><h4>無料相談</h4><p>30分〜1時間・無料。今の採用の状況と、どんな人が欲しいかを伺います。</p></div>
+    <div class="flow-step"><div class="n">02</div><h4>ご提案</h4><p>どこまで任せるか、どの媒体・手法でいくか。範囲とお見積りをご提案します。</p></div>
+    <div class="flow-step"><div class="n">03</div><h4>実行</h4><p>原稿づくり・掲載・スカウト・応募対応・面接まで、実務を代行します。</p></div>
+    <div class="flow-step"><div class="n">04</div><h4>報告・改善</h4><p>応募数や面接数を定期的にご報告。反応を見ながら打ち手を改善します。</p></div>
+  </div>
+</div></section>
+
+<!-- ===== 料金 ===== -->
+<style>
+  .price-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .price-lead{font-size:15px;color:var(--ink2);line-height:1.95;max-width:42em}
+  .price-badge{display:inline-block;background:var(--orange-soft);color:var(--orange);font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;margin-top:14px;letter-spacing:.03em}
+  .plans{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:26px}
+  .plan{border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:var(--bg);display:flex;flex-direction:column;position:relative}
+  .plan.reco{border:2px solid var(--orange)}
+  .plan .tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-size:12px;font-weight:700;padding:3px 14px;border-radius:999px;letter-spacing:.05em}
+  .plan .pname{font-size:15px;font-weight:700}
+  .plan .pnote{font-size:13px;color:var(--sub);margin-top:3px;min-height:2.6em;line-height:1.5}
+  .plan .amt{font-family:var(--disp);font-size:30px;font-weight:900;letter-spacing:.01em;margin:8px 0 2px;line-height:1.1}
+  .plan .amt small{font-size:14px;font-weight:700;color:var(--sub)}
+  .plan .tax{font-size:12px;color:var(--sub)}
+  .plan ul{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+  .plan li{font-size:14px;color:var(--ink2);line-height:1.65;padding-left:20px;position:relative}
+  .plan li::before{content:"✓";position:absolute;left:0;top:0;color:var(--orange);font-weight:700;font-size:13px}
+  .plan li.base{color:var(--sub)}
+  .plan li.base::before{content:"＋";color:var(--sub)}
+  .init{margin-top:18px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .init .l{font-size:14.5px;color:var(--ink2);line-height:1.7}
+  .init .l b{color:var(--ink)}
+  .init .r{font-family:var(--disp);font-size:20px;font-weight:900;white-space:nowrap}
+  .init .r small{font-size:13px;font-weight:700;color:var(--sub)}
+  .price-note{font-size:13px;color:var(--sub);margin-top:16px;line-height:1.7}
+  @media(max-width:720px){.plans{grid-template-columns:1fr}.plan .pnote{min-height:0}}
+</style>
+<section class="sec price-band" id="price"><div class="wrap">
+  <div class="eyebrow">PRICING</div>
+  <h2>料金プラン</h2>
+  <p class="price-lead">業務範囲に応じて、3つのプランからお選びいただけます。すべて月額固定・成果報酬なし。採用人数が増えても費用は膨らみません。</p>
+  <div class="price-badge">月額固定・成果報酬なし</div>
+  <div class="plans">
+    <div class="plan">
+      <div class="pname">スタンダード</div>
+      <div class="pnote">運用代行プラン</div>
+      <div class="amt">月額 <span class="num">15</span>万円</div>
+      <div class="tax">（税別）</div>
+      <ul>
+        <li>求人票・スカウト文の作成</li>
+        <li>採用ターゲット選定・配信代行</li>
+        <li>応募者対応・定例ミーティング</li>
+        <li>採用業務の負担軽減</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <div class="pname">プレミアム</div>
+      <div class="pnote">運用代行 ＋ 一次面接代行</div>
+      <div class="amt">月額 <span class="num">20</span>万円</div>
+      <div class="tax">（税別）</div>
+      <ul>
+        <li class="base">スタンダードの内容すべて</li>
+        <li>一次面接の同席・代行</li>
+        <li>選考確度のフィードバック</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <div class="pname">フルサポート</div>
+      <div class="pnote">運用代行 ＋ 面接代行 ＋ エージェント管理</div>
+      <div class="amt">月額 <span class="num">25</span>万円</div>
+      <div class="tax">（税別）</div>
+      <ul>
+        <li class="base">プレミアムの内容すべて</li>
+        <li>エージェントコントロール</li>
+        <li>複数紹介会社の窓口を一本化</li>
+      </ul>
+    </div>
+  </div>
+  <div class="init">
+    <div class="l"><b>初期費用　5万円（税別）</b><br>ペルソナ設計・アカウント／原稿の初期構築。新しい職種での新規ご契約時のみ（同じ職種の継続・再開は不要）。</div>
+    <div class="r">5万円<small>（税別）</small></div>
+  </div>
+  <p class="price-note">※ 求人媒体の掲載費用など、実費は別途かかる場合があります。詳しくはお見積り時にご説明します。<br>※ 求人媒体の選定・掲載のみのご相談も承っています。</p>
+</div></section>
+
+<!-- ===== 対象 ===== -->
+<style>
+  .target{font-size:15px;color:var(--ink2);line-height:1.95;max-width:42em}
+  .target b{color:var(--ink)}
+</style>
+<section class="sec"><div class="wrap">
+  <div class="eyebrow">FOR</div>
+  <h2>こんな会社におすすめです</h2>
+  <p class="target">業界は問いません。<b>「採用に手が回らない」中小企業なら、どんな業種でも</b>お手伝いできます。採用の担当者がいない会社、社長や採用担当者が、ほかの仕事と採用を兼務している会社、はじめて本格的に採用に取り組む会社——まずは一度、今の状況をお聞かせください。</p>
+</div></section>
+
+<!-- ===== お問い合わせ ===== -->
+<style>
+  .contact{background:var(--orange-soft);border-top:1px solid var(--line)}
+  .contact .eyebrow{color:var(--orange)}
+  .contact h2{color:var(--ink);font-family:var(--disp);font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:.03em;margin-bottom:12px}
+  .contact p.lead{font-size:15px;color:var(--ink2);line-height:1.9;max-width:38em}
+  .persons{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .person{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .person .role{font-size:13px;color:var(--orange);font-weight:700;letter-spacing:.08em}
+  .person .nm{font-size:18px;font-weight:700;margin:3px 0 10px;letter-spacing:.06em;color:var(--ink)}
+  .person .row{font-size:14.5px;color:var(--ink2);line-height:1.95}
+  .person .row .k{font-family:var(--en);font-size:12px;font-weight:600;color:var(--sub);letter-spacing:.1em;margin-right:8px}
+  .contact-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:24px;margin-top:30px;align-items:start}
+  .cform{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:26px 26px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .cform .frow{display:flex;flex-direction:column;gap:7px}
+  .cform .frow.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .cform .frow.two > div{display:flex;flex-direction:column;gap:7px}
+  .cform label{font-size:14px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:8px}
+  .cform .req{background:var(--orange);color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:5px;letter-spacing:.04em}
+  .cform input,.cform textarea{background:var(--bg2);border:1px solid var(--line);border-radius:9px;padding:11px 13px;font-size:14px;color:var(--ink);font-family:var(--body);width:100%}
+  .cform input::placeholder,.cform textarea::placeholder{color:var(--sub)}
+  .cform input:focus,.cform textarea:focus{outline:none;border-color:var(--orange)}
+  .cform textarea{resize:vertical}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:14px;color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;user-select:none;background:var(--bg)}
+  .chip:hover{border-color:var(--orange);color:var(--orange)}
+  .submit{background:var(--orange);color:#fff;border:none;border-radius:999px;padding:14px;font-size:15px;font-weight:700;font-family:var(--body);cursor:pointer;margin-top:4px}
+  .submit:hover{filter:brightness(1.05)}
+  .form-note{font-size:12.5px;color:var(--sub);text-align:center;margin-top:-4px}
+  .contact .wrap{text-align:center}.contact .eyebrow{justify-content:center}.contact .lead{margin-left:auto;margin-right:auto}
+  .cbox{max-width:640px;margin:30px auto 0;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:32px 28px 26px;text-align:center;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 3px rgba(28,25,23,.04)}
+  .cbox-t{font-size:17px;font-weight:700}
+  .cbox-d{font-size:14.5px;color:var(--ink2);line-height:1.9}
+  .cbox .submit{text-decoration:none;display:block;max-width:420px;width:100%;margin:4px auto 0}
+  .cbox-who{border-top:1px solid var(--line);padding-top:16px;margin-top:4px;font-size:15px;font-weight:700;color:var(--ink);letter-spacing:.04em}
+  .cbox-who span{display:block;font-size:12.5px;font-weight:700;color:var(--orange);letter-spacing:.08em;margin-bottom:4px}
+  .persons-col{display:flex;flex-direction:column;gap:14px}
+  .persons-col .or{font-size:14px;color:var(--sub);line-height:1.7}
+  .dev-note{font-size:13px;color:var(--orange);background:rgba(242,107,29,.1);border:1px solid rgba(242,107,29,.3);border-radius:10px;padding:12px 16px;margin-top:22px;line-height:1.7}
+  .dev-note b{color:var(--ink)}
+  @media(max-width:720px){.persons{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.cform .frow.two{grid-template-columns:1fr}}
+</style>
+<section class="sec contact" id="contact"><div class="wrap">
+  <div class="eyebrow">CONTACT</div>
+  <h2>まずは<span class="nw">30分〜1時間、</span>無料でお話を聞かせてください。</h2>
+  <p class="lead">「何から手をつければいいか分からない」という段階でも大丈夫です。お申し込みフォームから、お気軽にご連絡ください。</p>
+
+  <div class="cbox">
+    <p class="cbox-t">無料相談のお申し込み</p>
+    <p class="cbox-d">下のボタンを押すと、お申し込みフォームが開きます。会社名・お名前・ご相談内容をご記入のうえ、送ってください。</p>
+    <a class="submit" data-form href="#contact">無料相談を申し込む（フォーム）</a>
+    <p class="form-note">※ 2営業日以内に担当よりご連絡します。</p>
+    <p class="cbox-who"><span>このサービスの担当</span>採用支援　久保山 蓮</p>
+  </div>
+
+</div></section>
+
+
+<style>
+  .ft{padding:28px 0;border-top:1px solid var(--line);background:var(--bg)}
+  .ft .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .ft-nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+  .ft-nav a{color:var(--sub);text-decoration:none}
+  .ft-nav a:hover{color:var(--orange)}
+  .ft .b{display:flex;align-items:center;gap:9px;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+  .ft .cp{font-family:var(--en);font-size:12px;color:var(--sub);letter-spacing:.08em}
+  .ft .back{font-size:14px;color:var(--sub);text-decoration:none}
+  .ft .back:hover{color:var(--orange)}
+</style>
+<footer class="ft"><div class="wrap">
+  <a class="b" href="index.html" style="text-decoration:none">
+    <svg width="22" height="20" viewBox="1 2 38 35" aria-hidden="true"><line x1="3" y1="30" x2="37" y2="14" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><polygon points="22,21 15,35 29,35" fill="var(--orange)"/><rect x="29" y="4" width="8" height="8" fill="var(--orange)"/></svg>
+    株式会社レバレッジ
+  </a>
+  <nav class="ft-nav" aria-label="フッターメニュー">
+    <a href="about.html">私たちについて</a><a href="recruit.html">採用支援</a><a href="ai.html">AI業務効率化</a><a href="faq.html">よくある質問</a><a href="company.html">会社概要</a><a href="contact.html">お問い合わせ</a>
+  </nav>
+  <div class="cp">© <span data-year>2027</span> LEVERAGE Inc.</div>
+</div></footer>
+
+<script src="budoux.js?v=1"></script>
+<script src="site.js?v=13"></script>
+</body>
+</html>
