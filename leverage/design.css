@@ -280,6 +280,13 @@
 #lv .hero .btn-primary,#lv .submit,#lv .invite .cta{box-shadow:0 8px 22px rgba(194,68,0,.28)}
 #lv .svc-card,#lv .plan,#lv .price-card{transition:transform .25s,box-shadow .25s,opacity .7s}
 #lv .svc-card.in:hover,#lv .plan.in:hover,#lv .price-card.in:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(194,68,0,.16)}
+/* === 個人情報の取り扱い === */
+#lv .policy{max-width:860px}
+#lv .policy h2{font-size:22px;line-height:1.5;margin:40px 0 8px}
+#lv .policy p,#lv .policy li{font-size:16px;line-height:1.95;color:var(--ink2)}
+#lv .policy p{margin-bottom:10px}
+#lv .policy ul{margin:0 0 10px 1.3em}
+#lv .form-note a{color:var(--orange-d)}
 /* === ページの切り替わり（ページ名が動いて出てくる） === */
 html.pt-in::before{content:"";position:fixed;inset:0;z-index:199;background:linear-gradient(110deg,#D24C00,#EA600F 65%,#FF9440);animation:pt-safe .3s ease 4s forwards}
 html.pt-on #lv .hero *,html.pt-on #lv .hero::before,html.pt-on #lv .hero::after{animation-play-state:paused!important}

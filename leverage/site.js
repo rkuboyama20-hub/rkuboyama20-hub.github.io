@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // トップの大きな文字が、テコで持ち上がる動き
   // ページの切り替わり：ページ名が動いて出てから、次のページを見せる
   const root = document.documentElement;
-  const NAMES = { 'index.html': 'レバレッジ', 'recruit.html': '採用支援', 'ai.html': 'AI業務効率化', 'about.html': '私たちについて', 'faq.html': 'よくある質問', 'company.html': '会社概要', 'contact.html': '無料相談' };
+  const NAMES = { 'index.html': 'レバレッジ', 'recruit.html': '採用支援', 'ai.html': 'AI業務効率化', 'about.html': '私たちについて', 'faq.html': 'よくある質問', 'company.html': '会社概要', 'contact.html': '無料相談', 'privacy.html': '個人情報の取り扱い' };
   const cover = (name, cls) => {
     const el = document.createElement('div');
     el.className = 'pt ' + cls;
