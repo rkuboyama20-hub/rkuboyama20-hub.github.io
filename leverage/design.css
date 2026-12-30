@@ -287,6 +287,23 @@
 #lv .policy p{margin-bottom:10px}
 #lv .policy ul{margin:0 0 10px 1.3em}
 #lv .form-note a{color:var(--orange-d)}
+/* === 個人情報の同意チェック === */
+#lv .agree{text-align:left;width:max-content;max-width:100%;margin:26px auto 20px}
+#lv .agree-t{font-size:17px;font-weight:900;color:var(--ink);margin:0 0 12px;line-height:1.5}
+#lv .agree-row{display:flex;align-items:center;gap:12px}
+#lv .req{flex:none;background:var(--orange-d);color:#fff;font-size:13px;font-weight:700;line-height:1;padding:7px 11px;border-radius:4px}
+#lv .agree input{flex:none;width:28px;height:28px;margin:0;accent-color:var(--orange-d);cursor:pointer}
+#lv .agree input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#lv .agree-l{font-size:16px;font-weight:500;color:var(--ink);line-height:1.6}
+#lv .agree-l a{color:var(--orange-d);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#lv .agree-l svg{margin:0 5px 0 4px;vertical-align:-1px}
+#lv .agree-l label{cursor:pointer;padding:10px 0}
+#lv .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#lv .agree-e{color:#B3200E;font-size:14px;font-weight:700;line-height:1.6;margin:10px 0 0}
+#lv .agree-e:empty{display:none}
+#lv .agree.ng .agree-row{animation:lv-shake .4s}
+#lv .agree.ng input{outline:3px solid #B3200E;outline-offset:2px}
+@keyframes lv-shake{25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
 /* === ページの切り替わり（ページ名が動いて出てくる） === */
 html.pt-in::before{content:"";position:fixed;inset:0;z-index:199;background:linear-gradient(110deg,#D24C00,#EA600F 65%,#FF9440);animation:pt-safe .3s ease 4s forwards}
 html.pt-on #lv .hero *,html.pt-on #lv .hero::before,html.pt-on #lv .hero::after{animation-play-state:paused!important}

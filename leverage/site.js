@@ -21,6 +21,23 @@ document.addEventListener('DOMContentLoaded', () => {
     a.target = '_blank';
     a.rel = 'noopener';
   });
+  // 「個人情報の取り扱い」に同意のチェックがないと、フォームへ進めないようにする
+  document.querySelectorAll('[data-agree]').forEach(a => {
+    const box = document.getElementById('agree'), err = document.getElementById('agree-e');
+    if (!box) return;
+    const wrap = box.closest('.agree');
+    a.addEventListener('click', e => {
+      if (box.checked) return;
+      e.preventDefault();
+      err.textContent = '「個人情報の取り扱い」をご確認のうえ、チェックを入れてください。';
+      box.setAttribute('aria-invalid', 'true');
+      wrap.classList.remove('ng'); void wrap.offsetWidth; wrap.classList.add('ng');
+      box.focus();
+    });
+    box.addEventListener('change', () => {
+      if (box.checked) { err.textContent = ''; box.removeAttribute('aria-invalid'); wrap.classList.remove('ng'); }
+    });
+  });
 
   // メニュー（スマホは開閉式、「業務内容」は押すと開く）
   const hdr = document.getElementById('hdr');
